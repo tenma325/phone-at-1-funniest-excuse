@@ -37,6 +37,13 @@ stamped, in triplicate, and the phone kept the receipts.
   one percent and how many screenshots it blames.
 - `LICENSE` — MIT license for the code in this repository.
 
+## A note on dramatic exits
+
+Most devices fade out with a quiet warning. This one treats the
+last percent as a curtain call, which is honestly the correct
+use of a final milliamp: if the screen is going dark anyway,
+the last thing it shows may as well be memorable.
+
 ## Running it
 
 ```bash
