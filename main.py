@@ -39,6 +39,11 @@ def count_screenshots(line: str) -> int:
     return 0
 
 
+def farewell_is_final(line: str) -> bool:
+    """Check the goodbye really does close the show for good."""
+    return line.rstrip(".").endswith("goodbye forever")
+
+
 def render_entry() -> str:
     """Return the excuse as one single line, ready to write."""
     return " ".join(ENTRY.split())
@@ -51,6 +56,7 @@ def main() -> None:
     print(f"wrote {OUTPUT_PATH} ({len(line)} characters)")
     print(f"battery mood at 1%: {battery_mood(1)}")
     print(f"screenshots blamed: {count_screenshots(line)}")
+    print(f"farewell is final: {farewell_is_final(line)}")
 
 
 if __name__ == "__main__":
